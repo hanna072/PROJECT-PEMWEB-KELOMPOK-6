@@ -1,0 +1,13 @@
+# API Key dan konfigurasi rahasia
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# File sistem
+.DS_Store
