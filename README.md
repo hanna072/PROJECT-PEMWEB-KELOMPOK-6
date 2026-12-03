@@ -5,4 +5,4 @@
 # 1. JIhan Nur Khanifah (K1D025056)
 # 2. Fajar Kurniawan (K1D025060)
 # 3. Hanna Allyaardana (K1D025072)
-# 4. Raihanna Angginta Namora (K1D025113)
+4. Raihanna Angginta Namora (K1D025113)
